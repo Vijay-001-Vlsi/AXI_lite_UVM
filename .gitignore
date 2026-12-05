@@ -1,0 +1,20 @@
+# Simulation files
+simv
+simv.daidir/
+simv.vdb/
+csrc/
+*.vdb
+*.log
+logs/
+coverage_report/
+
+# Generated files
+ucli.key
+vc_hdrs.h
+verdi_config_file
+DVEfiles/
+novas.*
+*.vpd
+*.vcd
+*.fsdb
+.fsm.sch.verilog.xml

@@ -58,7 +58,8 @@ class scoreboard extends uvm_scoreboard;
         wr_data_q.push_back(in_t.WDATA);
         wr_strb_q.push_back(in_t.WSTRB);
       end
-      if (in_t.ARVALID && out_t.ARREADY) rd_addr_q.push_back(in_t.ARADDR);
+      if (in_t.ARVALID && out_t.ARREADY)
+		  rd_addr_q.push_back(in_t.ARADDR);
 
       // a write is complete once we have both address and data
       if (wr_addr_q.size() > 0 && wr_data_q.size() > 0)

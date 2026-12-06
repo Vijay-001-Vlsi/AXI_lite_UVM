@@ -52,7 +52,8 @@ class scoreboard extends uvm_scoreboard;
       fifo_out.get(out_t);
 
       // collect accepted address/data beats
-      if (in_t.AWVALID && out_t.AWREADY) wr_addr_q.push_back(in_t.AWADDR);
+      if (in_t.AWVALID && out_t.AWREADY) 
+		  wr_addr_q.push_back(in_t.AWADDR);
       if (in_t.WVALID  && out_t.WREADY) begin
         wr_data_q.push_back(in_t.WDATA);
         wr_strb_q.push_back(in_t.WSTRB);
